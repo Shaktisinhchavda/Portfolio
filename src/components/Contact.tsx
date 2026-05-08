@@ -66,7 +66,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 sm:py-32 relative">
+    <section id="contact" className="pt-12 sm:pt-16 pb-24 sm:pb-32 relative">
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--color-accent-lavender)]/5 to-transparent pointer-events-none" />
 

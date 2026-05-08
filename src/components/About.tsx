@@ -1,16 +1,17 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { HiSparkles, HiBeaker, HiServer } from "react-icons/hi";
+import { HiSparkles, HiBeaker, HiServer, HiAcademicCap } from "react-icons/hi";
+import Image from "next/image";
 
 export default function About() {
   return (
-    <section id="about" className="py-24 sm:py-32 relative overflow-hidden">
+    <section id="about" className="pt-12 sm:pt-16 pb-24 sm:pb-32 relative overflow-hidden">
       {/* Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-br from-[var(--color-accent-lavender)]/15 to-[var(--color-accent-rose)]/15 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 sm:px-12 lg:px-16 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
           {/* Left Column: Text Content */}
           <motion.div
@@ -30,17 +31,18 @@ export default function About() {
               </h2>
             </div>
             
-            {/* Intro Paragraph */}
+            {/* Intro Paragraph — matches resume summary */}
             <p className="text-lg sm:text-xl text-[var(--color-text-muted)] font-light leading-relaxed">
-              I am an AI and Machine Learning engineer focused on developing <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)] font-semibold">scalable AI systems</span>. My research and engineering work spans <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-rose)] to-[var(--color-accent-lavender)] font-semibold">agentic tooling</span>, sophisticated <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-lavender)] to-[var(--color-accent-plum)] font-semibold">deepfake detection</span>, and end-to-end intelligent automation.
+              AI/ML Engineer with hands-on experience in <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)] font-semibold">LLM fine-tuning (SFT, LoRA, QLoRA, GRPO)</span>, Reinforcement Learning, <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-rose)] to-[var(--color-accent-lavender)] font-semibold">Retrieval-Augmented Generation (RAG)</span>, and multi-agent system design. Skilled in building end-to-end ML pipelines — from model training and optimization to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-lavender)] to-[var(--color-accent-plum)] font-semibold">production deployment</span> using FastAPI, Docker, and REST APIs.
             </p>
             
-            {/* 3-Point Highlight Grid */}
+            {/* Highlight Grid */}
             <div className="space-y-5 pt-4">
               {[
-                { icon: <HiSparkles />, text: "Agentic AI & LLM Systems" },
-                { icon: <HiBeaker />, text: "Research & Applied Machine Learning" },
-                { icon: <HiServer />, text: "Scalable AI Application Development" },
+                { icon: <HiSparkles />, text: "LLM Fine-Tuning & Reinforcement Learning" },
+                { icon: <HiBeaker />, text: "RAG & Multi-Agent System Design" },
+                { icon: <HiServer />, text: "Production ML Pipelines & Deployment" },
+                { icon: <HiAcademicCap />, text: "B.Tech AI/ML — LDCE, CGPA: 8.3/10" },
               ].map((item, idx) => (
                 <motion.div 
                   key={idx}
@@ -56,6 +58,31 @@ export default function About() {
                   <span className="text-[var(--color-text-muted)] text-lg group-hover:text-[var(--color-text-main)] transition-colors duration-300 font-medium">
                     {item.text}
                   </span>
+                </motion.div>
+              ))}
+            </div>
+
+            {/* Key Metrics from resume */}
+            <div className="grid grid-cols-3 gap-4 pt-4">
+              {[
+                { metric: "100%", label: "BrowserGym Accuracy" },
+                { metric: "20%", label: "Latency Reduction" },
+                { metric: "15%", label: "Cross-Domain Gain" },
+              ].map((stat, idx) => (
+                <motion.div
+                  key={idx}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: 0.4 + (idx * 0.1) }}
+                  className="text-center p-4 rounded-xl bg-white/60 border border-gray-100 hover:border-[var(--color-accent-lavender)]/40 hover:shadow-sm transition-all duration-300"
+                >
+                  <div className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)]">
+                    {stat.metric}
+                  </div>
+                  <div className="text-xs text-[var(--color-text-muted)] font-medium mt-1">
+                    {stat.label}
+                  </div>
                 </motion.div>
               ))}
             </div>
@@ -80,22 +107,39 @@ export default function About() {
               <div className="absolute -top-20 -right-20 w-48 h-48 bg-[var(--color-accent-rose)]/20 rounded-full blur-3xl group-hover:bg-[var(--color-accent-rose)]/30 transition-colors duration-500" />
               <div className="absolute -bottom-20 -left-20 w-48 h-48 bg-[var(--color-accent-lavender)]/20 rounded-full blur-3xl group-hover:bg-[var(--color-accent-lavender)]/30 transition-colors duration-500" />
 
+              {/* Top: Badge + Role */}
               <div className="relative z-10 flex justify-between items-start">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[var(--color-accent-lavender)] to-[var(--color-accent-rose)] flex items-center justify-center text-white font-bold text-2xl shadow-md shadow-[var(--color-accent-lavender)]/20">
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[var(--color-accent-lavender)] to-[var(--color-accent-rose)] flex items-center justify-center text-white font-bold text-xl shadow-md shadow-[var(--color-accent-lavender)]/20">
                   SC
                 </div>
                 <div className="px-3 py-1 rounded-full bg-white/60 border border-gray-200 text-xs font-semibold text-[var(--color-text-muted)] backdrop-blur-md shadow-sm">
-                  AI Engineer
+                  AI/ML Engineer
                 </div>
               </div>
 
-              <div className="relative z-10 space-y-2">
-                <h3 className="text-2xl font-bold text-[var(--color-text-main)]">Shaktisinh Chavda</h3>
+              {/* Center: Anime Figure */}
+              <div className="relative z-10 flex-1 flex items-center justify-center py-2">
+                <div className="relative w-48 h-48 sm:w-56 sm:h-56 group-hover:scale-105 transition-transform duration-500">
+                  <Image
+                    src="/zoro.png"
+                    alt="Anime avatar"
+                    fill
+                    className="object-contain rounded-2xl about-anime-image"
+                    priority
+                  />
+                </div>
+              </div>
+
+              {/* Bottom: Info */}
+              <div className="relative z-10 space-y-1">
+                <h3 className="text-xl font-bold text-[var(--color-text-main)]">Shaktisinh Chavda</h3>
                 <p className="text-[var(--color-text-muted)] font-medium text-sm">
-                  Engineering Student <br/>
-                  LD College of Engineering
+                  B.Tech, AI & Machine Learning
                 </p>
-                <div className="pt-4 flex gap-2">
+                <p className="text-[var(--color-text-muted)] text-xs">
+                  LD College of Engineering · Ahmedabad
+                </p>
+                <div className="pt-3 flex gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-lavender)] animate-pulse" />
                   <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-rose)] animate-pulse delay-75" />
                   <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-champagne)] animate-pulse delay-150" />

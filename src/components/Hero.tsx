@@ -47,9 +47,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="text-lg sm:text-xl md:text-[1.35rem] text-[var(--color-text-muted)] mb-6 font-medium tracking-wide text-center"
+          className="text-lg sm:text-xl md:text-[1.35rem] text-[var(--color-text-muted)] mb-3 font-medium tracking-wide text-center"
         >
-          AI/ML Engineer
+          AI/ML Engineer  •  Full Stack AI Developer  •  LLM &amp; RL Specialist
         </motion.p>
 
         {/* Subtext */}
@@ -71,7 +71,7 @@ export default function Hero() {
         >
           <motion.a
             href="#projects"
-            className="px-8 py-3.5 rounded-full bg-[var(--color-text-main)] text-white font-medium hover:bg-gray-800 hover:shadow-xl hover:shadow-gray-200 transition-all duration-300"
+            className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)] text-white font-medium hover:shadow-xl hover:shadow-[var(--color-accent-plum)]/20 transition-all duration-300"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.95 }}
           >
@@ -103,7 +103,7 @@ export default function Hero() {
             <FaGithub size={22} />
           </a>
           <a
-            href="https://www.linkedin.com/in/connectshaktisinh"
+            href="https://www.linkedin.com/in/connectshaktisinh/"
             target="_blank"
             rel="noopener noreferrer"
             className="p-3.5 rounded-full border border-gray-200 bg-white/50 text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-white hover:border-gray-300 hover:shadow-sm transition-all duration-300"

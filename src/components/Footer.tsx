@@ -6,7 +6,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-[var(--color-glass-border)] bg-[var(--color-dark-950)]">
+    <footer className="border-t border-[var(--color-glass-border)]">
       <div className="max-w-6xl mx-auto px-6 sm:px-12 lg:px-16 py-8">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           {/* Left */}
@@ -15,9 +15,9 @@ export default function Footer() {
               href="#"
               className="font-[family-name:var(--font-heading)] text-lg font-bold gradient-text"
             >
-              SC<span className="text-[var(--color-neon-blue)]">.</span>
+              SC<span className="text-[var(--color-accent-rose)]">.</span>
             </a>
-            <p className="text-gray-500 text-sm mt-1">
+            <p className="text-[var(--color-text-muted)] text-sm mt-1">
               © {currentYear} Shaktisinh Chavda. All rights reserved.
             </p>
           </div>
@@ -28,23 +28,23 @@ export default function Footer() {
               href="https://github.com/Shaktisinhchavda"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-[var(--color-neon-blue)] transition-colors"
+              className="text-[var(--color-text-muted)] hover:text-[var(--color-accent-plum)] transition-colors"
               aria-label="GitHub"
             >
               <FaGithub size={18} />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/connectshaktisinh/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-[var(--color-neon-blue)] transition-colors"
+              className="text-[var(--color-text-muted)] hover:text-[var(--color-accent-plum)] transition-colors"
               aria-label="LinkedIn"
             >
               <FaLinkedin size={18} />
             </a>
             <a
-              href="mailto:contact@shaktisinh.dev"
-              className="text-gray-500 hover:text-[var(--color-neon-blue)] transition-colors"
+              href="mailto:connectshaktisinh@gmail.com"
+              className="text-[var(--color-text-muted)] hover:text-[var(--color-accent-plum)] transition-colors"
               aria-label="Email"
             >
               <FaEnvelope size={18} />

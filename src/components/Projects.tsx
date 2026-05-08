@@ -6,46 +6,46 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
-    title: "VizDataAI",
-    subtitle: "AI-powered Data Visualization Assistant",
+    title: "Browser Control Agent with RL",
+    subtitle: "Autonomous Web Navigation via Reinforcement Learning",
     description:
-      "A smart tool that takes raw data as input and automatically generates visual insights using AI-driven analysis and chart recommendations.",
-    tech: ["Python", "Data Science", "NLP", "Chart Libraries"],
-    github: "https://github.com/Shaktisinhchavda/VizDataAI",
+      "Fine-tuned Qwen2.5-0.5B for autonomous web navigation using a two-phase pipeline (SFT warm-up → GRPO), achieving 100% task accuracy on BrowserGym benchmarks — 4× improvement over zero-shot baseline. Dockerized end-to-end RL training pipeline with custom reward shaping, optimized for a single 4 GB VRAM GPU.",
+    tech: ["PyTorch", "HuggingFace TRL", "LoRA", "GRPO", "BrowserGym", "Docker"],
+    github: "https://github.com/Shaktisinhchavda/browser-agent-rl",
+    color: "var(--color-accent-plum)",
+  },
+  {
+    title: "WebMorph AI",
+    subtitle: "AI-Powered Visual Web Editor",
+    description:
+      "Production-ready AI web editor that translates natural language instructions into real-time UI modifications using Gemini Flash and local LLMs, processing 50+ concurrent edit sessions. Features a non-destructive JSON style-patching engine with intelligent element bubbling, preserving complex DOM structures.",
+    tech: ["Next.js", "FastAPI", "Playwright", "Gemini API", "Ollama", "TypeScript"],
+    github: "https://github.com/Shaktisinhchavda/webmorph",
     color: "var(--color-accent-lavender)",
+  },
+  {
+    title: "VizDataAI",
+    subtitle: "Natural Language Data Analytics Platform",
+    description:
+      "AI-powered data analytics platform enabling natural language querying, manipulation, and visualization via a multi-agent LangChain architecture — 40% faster than single-agent baseline. Integrated local LLM inference (Ollama) for fully offline, privacy-preserving enterprise data analysis with automated chart generation.",
+    tech: ["FastAPI", "LangChain", "Multi-Agent Systems", "Pandas", "Matplotlib"],
+    github: "https://github.com/Shaktisinhchavda/VizDataAI",
+    color: "var(--color-accent-rose)",
   },
   {
     title: "Deepfake Detection Research",
     subtitle: "Cross-Domain Manipulated Media Detection",
     description:
-      "Research-oriented deep learning setup for manipulated media detection with strong cross-domain behavior. Domain-adversarial training for stronger generalization.",
-    tech: ["TensorFlow", "ResNet50", "Domain Adaptation", "Computer Vision"],
+      "Deep learning framework for manipulated media detection using domain-adversarial training, improving cross-domain accuracy by 15% on unseen data distributions. Curated 10,000+ sample dataset spanning FaceSwap, Face2Face, and NeuralTextures generation techniques for robust evaluation.",
+    tech: ["TensorFlow", "GANs", "Domain-Adversarial Networks", "OpenCV"],
     github: "https://github.com/Shaktisinhchavda/DFD-Research",
-    color: "var(--color-accent-plum)",
-  },
-  {
-    title: "AI Research Blog Generator",
-    subtitle: "Automated Research Article Generation",
-    description:
-      "Generates tailored research blog articles using AI models on any given topic, complete with citations, sections, and coherent structure.",
-    tech: ["NLP", "LLMs", "Prompt Engineering"],
-    github: "https://github.com/Shaktisinhchavda/ai-research-blog-generator",
-    color: "var(--color-accent-rose)",
-  },
-  {
-    title: "MathGPT",
-    subtitle: "AI for Solving & Explaining Math Concepts",
-    description:
-      "Interactive AI assistant that solves math problems with step-by-step explanations, making complex concepts accessible and intuitive.",
-    tech: ["Python", "NLP", "LLM Integration"],
-    github: "https://github.com/Shaktisinhchavda/MathGPT",
     color: "var(--color-accent-champagne)",
   },
 ];
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 sm:py-32 relative bg-[var(--color-light-surf)]">
+    <section id="projects" className="pt-12 sm:pt-16 pb-24 sm:pb-32 relative bg-[var(--color-light-surf)]">
       <div className="max-w-6xl mx-auto px-6 sm:px-12 lg:px-16">
         <SectionHeading
           title="Featured Projects"

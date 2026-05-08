@@ -6,22 +6,23 @@ import { HiBriefcase, HiExternalLink } from "react-icons/hi";
 
 const experiences = [
   {
-    role: "AI/ML Intern",
-    company: "Unada",
+    role: "AI/ML Engineer Intern",
+    company: "Unada Pvt. Ltd.",
     companyUrl: "https://unada.io/",
-    period: "Present",
+    location: "Ahmedabad",
+    period: "March 2026 – April 2026",
     description: [
-      "Working on AI/ML solutions and contributing to cutting-edge projects",
-      "Building and deploying machine learning models for production use cases",
-      "Collaborating with cross-functional teams to develop AI-powered features",
+      "Optimized ML inference pipeline using model quantization and batch processing, reducing API response latency by 20% and improving throughput for 10K+ daily prediction requests.",
+      "Deployed real-time model monitoring dashboard (Python, FastAPI) with automated prediction drift detection, reducing production bug identification time by 35%.",
+      "Shipped 3 ML-driven features to production within a 4-week sprint cycle, collaborating with cross-functional engineering and product teams using Agile methodology.",
     ],
-    tech: ["Python", "Machine Learning", "NLP", "AI Systems"],
+    tech: ["Python", "FastAPI", "Model Quantization", "ML Pipelines", "Agile"],
   },
 ];
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-24 sm:py-32 relative">
+    <section id="experience" className="pt-12 sm:pt-16 pb-24 sm:pb-32 relative">
       {/* Background accent */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--color-accent-champagne)]/10 to-transparent pointer-events-none" />
 
@@ -65,6 +66,9 @@ export default function Experience() {
                       {exp.company}
                       <HiExternalLink size={14} />
                     </a>
+                    <p className="text-sm text-[var(--color-text-muted)] mt-1">
+                      {exp.location}
+                    </p>
                   </div>
                   <span className="px-3 py-1 text-xs font-semibold rounded-full bg-[var(--color-accent-lavender)]/15 text-[var(--color-accent-plum)] border border-[var(--color-accent-lavender)]/30">
                     {exp.period}
