@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section id="about" className="pt-12 sm:pt-16 pb-24 sm:pb-32 relative overflow-hidden">
       {/* Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-br from-[var(--color-accent-lavender)]/15 to-[var(--color-accent-rose)]/15 rounded-full blur-[100px] pointer-events-none" />
+      <div className="section-ambient absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 sm:px-12 lg:px-16 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -43,13 +43,9 @@ export default function About() {
                 { icon: <HiBeaker />, text: "AI Evaluation & Benchmarking" },
                 { icon: <HiServer />, text: "AI Agents & Multi-Agent Systems" },
                 { icon: <HiAcademicCap />, text: "B.Tech AI/ML — LDCE, CGPA: 7.9/10" },
-              ].map((item, idx) => (
-                <motion.div 
-                  key={idx}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: 0.2 + (idx * 0.1) }}
+              ].map((item) => (
+                <div
+                  key={item.text}
                   className="flex items-center gap-4 group cursor-default"
                 >
                   <div className="w-10 h-10 rounded-lg bg-white border border-[var(--color-glass-border)] flex items-center justify-center text-[var(--color-accent-plum)] shadow-sm group-hover:scale-110 group-hover:border-[var(--color-accent-plum)]/30 group-hover:shadow-md transition-all duration-300">
@@ -58,7 +54,7 @@ export default function About() {
                   <span className="text-[var(--color-text-muted)] text-lg group-hover:text-[var(--color-text-main)] transition-colors duration-300 font-medium">
                     {item.text}
                   </span>
-                </motion.div>
+                </div>
               ))}
             </div>
 
@@ -68,13 +64,9 @@ export default function About() {
                 { metric: "100%", label: "BrowserGym Test Accuracy" },
                 { metric: "2", label: "AI Internships" },
                 { metric: "4 GB", label: "VRAM Training Setup" },
-              ].map((stat, idx) => (
-                <motion.div
-                  key={idx}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: 0.4 + (idx * 0.1) }}
+              ].map((stat) => (
+                <div
+                  key={stat.label}
                   className="text-center p-4 rounded-xl bg-white/60 border border-gray-100 hover:border-[var(--color-accent-lavender)]/40 hover:shadow-sm transition-all duration-300"
                 >
                   <div className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)]">
@@ -83,7 +75,7 @@ export default function About() {
                   <div className="text-xs text-[var(--color-text-muted)] font-medium mt-1">
                     {stat.label}
                   </div>
-                </motion.div>
+                </div>
               ))}
             </div>
           </motion.div>
@@ -140,9 +132,9 @@ export default function About() {
                   LD College of Engineering · Ahmedabad
                 </p>
                 <div className="pt-3 flex gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-lavender)] animate-pulse" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-rose)] animate-pulse delay-75" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-champagne)] animate-pulse delay-150" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-lavender)]" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-rose)]" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-champagne)]" />
                 </div>
               </div>
               

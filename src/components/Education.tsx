@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
 import { HiAcademicCap } from "react-icons/hi";
 
@@ -13,11 +10,7 @@ export default function Education() {
           subtitle="Academic foundation in AI & Machine Learning"
         />
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+        <div
           className="glass-card p-6 sm:p-8 bg-white/70 shadow-sm hover:shadow-md transition-all duration-300 group hover:border-[var(--color-accent-lavender)]/40"
         >
           <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
@@ -66,7 +59,7 @@ export default function Education() {
               ))}
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

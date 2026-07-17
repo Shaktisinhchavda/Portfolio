@@ -10,14 +10,12 @@ export default function Hero() {
       id="hero"
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-grid"
     >
-      {/* Soft Ambient Glow Orbs */}
-      <div className="absolute top-[10%] left-[10%] w-[600px] h-[600px] bg-gradient-to-br from-[var(--color-accent-lavender)]/20 to-transparent rounded-full blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-[20%] right-[10%] w-[500px] h-[500px] bg-gradient-to-tl from-[var(--color-accent-champagne)]/30 to-transparent rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute top-[30%] left-[50%] -translate-x-1/2 w-[800px] h-[400px] bg-[var(--color-accent-rose)]/10 rounded-full blur-[150px] pointer-events-none" />
+      {/* GPU-friendly ambient background without large blur filters */}
+      <div className="hero-ambient absolute inset-0 pointer-events-none" />
 
       {/* Floating abstract geometric shapes for elegance */}
-      <div className="absolute top-[20%] right-[15%] w-16 h-16 rounded-3xl bg-[var(--color-accent-lavender)]/20 rotate-12 backdrop-blur-md animate-float pointer-events-none" />
-      <div className="absolute bottom-[30%] left-[20%] w-24 h-24 rounded-full bg-[var(--color-accent-champagne)]/30 backdrop-blur-md animate-float delay-700 pointer-events-none" />
+      <div className="absolute top-[20%] right-[15%] w-16 h-16 rounded-3xl bg-[var(--color-accent-lavender)]/20 rotate-12 animate-float pointer-events-none" />
+      <div className="absolute bottom-[30%] left-[20%] w-24 h-24 rounded-full bg-[var(--color-accent-champagne)]/30 animate-float delay-700 pointer-events-none" />
       
       <div className="relative z-10 max-w-5xl mx-auto px-6 sm:px-12 text-center">
         {/* Availability Badge */}

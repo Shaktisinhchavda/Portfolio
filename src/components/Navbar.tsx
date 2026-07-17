@@ -20,8 +20,12 @@ export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 50);
-    window.addEventListener("scroll", handleScroll);
+    const handleScroll = () => {
+      const next = window.scrollY > 50;
+      setScrolled((current) => (current === next ? current : next));
+    };
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -29,7 +33,7 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[var(--color-glass-bg)] backdrop-blur-xl border-b border-[var(--color-glass-border)] shadow-sm"
+          ? "bg-[var(--color-glass-bg)] backdrop-blur-md border-b border-[var(--color-glass-border)] shadow-sm"
           : "bg-transparent"
       }`}
     >
@@ -128,7 +132,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-[var(--color-glass-bg)] backdrop-blur-xl border-b border-[var(--color-glass-border)] shadow-sm"
+            className="md:hidden bg-[var(--color-glass-bg)] backdrop-blur-md border-b border-[var(--color-glass-border)] shadow-sm"
           >
             <div className="px-4 py-6 space-y-4">
               {navLinks.map((link, i) => (

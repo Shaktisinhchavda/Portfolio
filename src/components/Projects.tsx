@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
@@ -32,6 +29,15 @@ const projects = [
     github: "https://github.com/Shaktisinhchavda/VizDataAI",
     color: "var(--color-accent-rose)",
   },
+  {
+    title: "Deepfake Detection Research",
+    subtitle: "Cross-Domain Manipulated Media Detection",
+    description:
+      "Deep learning framework for manipulated media detection using domain-adversarial training, improving cross-domain accuracy by 15% on unseen data distributions. Curated 10,000+ sample dataset spanning FaceSwap, Face2Face, and NeuralTextures generation techniques for robust evaluation.",
+    tech: ["TensorFlow", "GANs", "Domain-Adversarial Networks", "OpenCV"],
+    github: "https://github.com/Shaktisinhchavda/DFD-Research",
+    color: "var(--color-accent-champagne)",
+  },
 ];
 
 export default function Projects() {
@@ -44,15 +50,10 @@ export default function Projects() {
         />
 
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
-          {projects.map((project, i) => (
-            <motion.div
+          {projects.map((project) => (
+            <article
               key={project.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              whileHover={{ y: -5 }}
-              className="glass-card p-6 sm:p-8 group relative overflow-hidden bg-white/70 hover:bg-white transition-colors duration-500 shadow-sm hover:shadow-md"
+              className="glass-card p-6 sm:p-8 group relative overflow-hidden bg-white/70 hover:bg-white transition-[transform,background-color,border-color,box-shadow] duration-200 shadow-sm hover:shadow-md hover:-translate-y-1"
             >
               {/* Soft Glow on hover */}
               <div
@@ -114,7 +115,7 @@ export default function Projects() {
                   View on GitHub <FaExternalLinkAlt size={12} />
                 </a>
               </div>
-            </motion.div>
+            </article>
           ))}
         </div>
       </div>

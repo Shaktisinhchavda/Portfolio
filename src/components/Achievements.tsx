@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
 import { HiStar, HiLightningBolt, HiChip } from "react-icons/hi";
 
@@ -41,15 +38,10 @@ export default function Achievements() {
         />
 
         <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
-          {achievements.map((item, i) => (
-            <motion.div
+          {achievements.map((item) => (
+            <article
               key={item.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.15 }}
-              whileHover={{ y: -5 }}
-              className="glass-card p-6 sm:p-8 group relative overflow-hidden bg-white/70 hover:bg-white transition-all duration-500 shadow-sm hover:shadow-md text-center"
+              className="glass-card p-6 sm:p-8 group relative overflow-hidden bg-white/70 hover:bg-white transition-[transform,background-color,border-color,box-shadow] duration-200 shadow-sm hover:shadow-md hover:-translate-y-1 text-center"
             >
               {/* Glow */}
               <div
@@ -75,7 +67,7 @@ export default function Achievements() {
                   {item.description}
                 </p>
               </div>
-            </motion.div>
+            </article>
           ))}
         </div>
       </div>

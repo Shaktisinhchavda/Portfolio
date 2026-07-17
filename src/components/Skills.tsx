@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import {
   SiPython,
   SiPytorch,
@@ -99,30 +96,20 @@ export default function Skills() {
       <div className="relative max-w-5xl mx-auto px-6 sm:px-12 lg:px-16">
         
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mb-16 space-y-3"
-        >
+        <div className="mb-16 space-y-3">
           <h2 className="text-3xl sm:text-4xl font-light text-[var(--color-text-main)] tracking-tight">
             Technical <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)]">Expertise</span>
           </h2>
           <p className="text-lg text-[var(--color-text-muted)] font-light">
             Core technologies and frameworks I work with
           </p>
-        </motion.div>
+        </div>
 
         {/* Grid Layout */}
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-16">
-          {skillCategories.map((category, catIdx) => (
-            <motion.div
+          {skillCategories.map((category) => (
+            <div
               key={category.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: catIdx * 0.1 }}
               className="flex flex-col"
             >
               <div className="flex items-center gap-3 mb-6">
@@ -135,16 +122,9 @@ export default function Skills() {
               </div>
 
               <div className="flex flex-wrap gap-2">
-                {category.skills.map((skill, skillIdx) => (
-                  <motion.div
+                {category.skills.map((skill) => (
+                  <div
                     key={skill.name}
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{
-                      duration: 0.3,
-                      delay: catIdx * 0.1 + skillIdx * 0.03,
-                    }}
                     className="flex items-center gap-2 py-2 px-3 rounded-lg border border-gray-100 bg-white/80 hover:bg-white hover:border-[var(--color-accent-lavender)]/40 hover:shadow-sm transition-all duration-300 group cursor-default"
                   >
                     <span
@@ -155,10 +135,10 @@ export default function Skills() {
                     <span className="text-[var(--color-text-muted)] group-hover:text-[var(--color-text-main)] transition-colors duration-300 text-sm font-medium">
                       {skill.name}
                     </span>
-                  </motion.div>
+                  </div>
                 ))}
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

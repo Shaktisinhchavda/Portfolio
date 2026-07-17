@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
 import { HiBriefcase } from "react-icons/hi";
 
@@ -46,13 +43,9 @@ export default function Experience() {
           {/* Timeline line */}
           <div className="absolute left-6 sm:left-8 top-0 bottom-0 w-[2px] bg-gradient-to-b from-[var(--color-accent-lavender)] via-[var(--color-accent-rose)] to-transparent" />
 
-          {experiences.map((exp, i) => (
-            <motion.div
+          {experiences.map((exp) => (
+            <article
               key={exp.company}
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: i * 0.2 }}
               className="relative pl-16 sm:pl-20 pb-12 last:pb-0"
             >
               {/* Timeline dot */}
@@ -98,7 +91,7 @@ export default function Experience() {
                   ))}
                 </div>
               </div>
-            </motion.div>
+            </article>
           ))}
         </div>
       </div>
