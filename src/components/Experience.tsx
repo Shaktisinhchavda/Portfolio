@@ -2,21 +2,30 @@
 
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
-import { HiBriefcase, HiExternalLink } from "react-icons/hi";
+import { HiBriefcase } from "react-icons/hi";
 
 const experiences = [
   {
-    role: "AI/ML Engineer Intern",
+    role: "AI Research Intern",
+    company: "Ambiguity Labs",
+    location: "Remote",
+    period: "June 2026 – Present",
+    description: [
+      "Create and submit benchmark tasks used to test AI systems, with clear instructions and measurable pass/fail criteria.",
+      "Review tasks from other contributors to identify unclear requirements, incorrect results, inconsistent difficulty, and evaluation gaps.",
+    ],
+    tech: ["AI Evaluation", "Benchmarking", "Task Design", "Quality Review"],
+  },
+  {
+    role: "AI Engineer Intern",
     company: "Unada Pvt. Ltd.",
-    companyUrl: "https://unada.io/",
     location: "Ahmedabad",
     period: "March 2026 – April 2026",
     description: [
-      "Optimized ML inference pipeline using model quantization and batch processing, reducing API response latency by 20% and improving throughput for 10K+ daily prediction requests.",
-      "Deployed real-time model monitoring dashboard (Python, FastAPI) with automated prediction drift detection, reducing production bug identification time by 35%.",
-      "Shipped 3 ML-driven features to production within a 4-week sprint cycle, collaborating with cross-functional engineering and product teams using Agile methodology.",
+      "Improved AI-generated construction progress reports through context engineering and replaced hardcoded report parameters with configurable settings.",
+      "Created image and video assets for client work using prompt engineering across multiple generative AI tools.",
     ],
-    tech: ["Python", "FastAPI", "Model Quantization", "ML Pipelines", "Agile"],
+    tech: ["Context Engineering", "Prompt Engineering", "Generative AI", "Configuration Design"],
   },
 ];
 
@@ -56,16 +65,10 @@ export default function Experience() {
                     <h3 className="text-xl font-bold text-[var(--color-text-main)] font-[family-name:var(--font-heading)]">
                       {exp.role}
                     </h3>
-                    <a
-                      href={exp.companyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-[var(--color-accent-plum)] hover:text-[var(--color-accent-rose)] transition-colors text-lg font-semibold mt-1"
-                    >
+                    <div className="inline-flex items-center gap-2 text-[var(--color-accent-plum)] text-lg font-semibold mt-1">
                       <HiBriefcase size={18} />
                       {exp.company}
-                      <HiExternalLink size={14} />
-                    </a>
+                    </div>
                     <p className="text-sm text-[var(--color-text-muted)] mt-1">
                       {exp.location}
                     </p>

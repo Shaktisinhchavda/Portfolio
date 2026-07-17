@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaktisinh Chavda — AI Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== Reset & Base ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 10.5pt;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #2b2b2b;
+            line-height: 1.45;
+            background: #f5f5f5;
+        }
+
+        /* ===== Page Container ===== */
+        .resume {
+            width: 210mm;
+            min-height: 297mm;
+            max-height: 297mm;
+            margin: 20px auto;
+            padding: 30px 38px 26px 38px;
+            background: #fff;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* ===== Header ===== */
+        .header {
+            text-align: center;
+            margin-bottom: 13px;
+            padding-bottom: 11px;
+            border-bottom: 1.5px solid #1a1a1a;
+        }
+
+        .header h1 {
+            font-size: 22pt;
+            font-weight: 700;
+            color: #1a1a1a;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 3px;
+        }
+
+        .header .subtitle {
+            font-size: 10pt;
+            font-weight: 500;
+            color: #555;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .contact-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 6px 0;
+            font-size: 8.8pt;
+            color: #444;
+        }
+
+        .contact-row a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .contact-row a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-row .sep {
+            margin: 0 8px;
+            color: #bbb;
+        }
+
+        /* ===== Section ===== */
+        .section {
+            margin-bottom: 11px;
+        }
+
+        .section-title {
+            font-size: 9.5pt;
+            font-weight: 700;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #d0d0d0;
+            margin-bottom: 6px;
+        }
+
+        /* ===== Summary ===== */
+        .summary p {
+            font-size: 9.2pt;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        /* ===== Experience & Projects ===== */
+        .entry {
+            margin-bottom: 8px;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+            flex-wrap: wrap;
+        }
+
+        .entry-title {
+            font-size: 9.8pt;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .entry-meta {
+            font-size: 8.5pt;
+            color: #666;
+            font-weight: 400;
+        }
+
+        .entry-tech {
+            font-size: 8.3pt;
+            color: #555;
+            margin-bottom: 3px;
+            font-style: italic;
+        }
+
+        .entry ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .entry li {
+            font-size: 9.2pt;
+            color: #333;
+            padding-left: 14px;
+            position: relative;
+            margin-bottom: 2.5px;
+            line-height: 1.45;
+        }
+
+        .entry li::before {
+            content: "–";
+            position: absolute;
+            left: 0;
+            color: #888;
+            font-weight: 600;
+        }
+
+        /* ===== Skills ===== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 110px 1fr;
+            row-gap: 3px;
+            font-size: 9.2pt;
+        }
+
+        .skill-label {
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .skill-value {
+            color: #333;
+        }
+
+        /* ===== Education ===== */
+        .education-line {
+            font-size: 9.2pt;
+            color: #333;
+        }
+
+        .education-line strong {
+            color: #1a1a1a;
+        }
+
+        /* ===== Links row for projects ===== */
+        .project-link {
+            font-size: 8.3pt;
+        }
+
+        .project-link a {
+            color: #444;
+            text-decoration: none;
+        }
+
+        .project-link a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== Print ===== */
+        @media print {
+            body {
+                background: #fff;
+            }
+
+            .resume {
+                margin: 0;
+                box-shadow: none;
+                padding: 30px 38px 26px 38px;
+                width: 100%;
+                min-height: auto;
+                max-height: none;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="resume">
+
+        <!-- ===== HEADER ===== -->
+        <header class="header">
+            <h1>Shaktisinh Chavda</h1>
+            <div class="subtitle">AI Engineer</div>
+            <div class="contact-row">
+                <a href="mailto:connectshaktisinh@gmail.com">connectshaktisinh@gmail.com</a>
+                <span class="sep">|</span>
+                <span>+91-7211158468</span>
+                <span class="sep">|</span>
+                <span>Ahmedabad, India</span>
+                <span class="sep">|</span>
+                <a href="https://linkedin.com/in/connectshaktisinh" target="_blank">LinkedIn</a>
+                <span class="sep">|</span>
+                <a href="https://github.com/Shaktisinhchavda" target="_blank">GitHub</a>
+                <span class="sep">|</span>
+                <a href="https://www.shaktisinh.engineer" target="_blank">shaktisinh.engineer</a>
+            </div>
+        </header>
+
+        <!-- ===== SUMMARY ===== -->
+        <section class="section summary">
+            <div class="section-title">Summary</div>
+            <p>
+                AI engineer and final-year B.Tech student with hands-on experience in LLM fine-tuning,
+                reinforcement learning, AI agents, and model evaluation. Currently creating and reviewing AI benchmark
+                tasks at Ambiguity Labs. Built a browser automation agent that improved from 25% to 100% accuracy on the
+                project's BrowserGym test suite, along with AI tools for web editing and data analysis.
+            </p>
+        </section>
+
+        <!-- ===== EXPERIENCE ===== -->
+        <section class="section">
+            <div class="section-title">Experience</div>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">AI Research Intern — Ambiguity Labs (Remote)</span>
+                    <span class="entry-meta">Jun 2026 – Present</span>
+                </div>
+                <ul>
+                    <li>Create and submit benchmark tasks used to test AI systems, with clear instructions and
+                        measurable pass/fail criteria.</li>
+                    <li>Review tasks submitted by other contributors to catch unclear requirements, incorrect results,
+                        inconsistent difficulty, and gaps in evaluation.</li>
+                </ul>
+            </div>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">AI Engineer Intern — Unada Pvt. Ltd., Ahmedabad</span>
+                    <span class="entry-meta">Mar 2026 – Apr 2026</span>
+                </div>
+                <ul>
+                    <li>Improved AI-generated construction progress reports through context engineering and replaced
+                        hardcoded report parameters with configurable settings.</li>
+                    <li>Created image and video assets for client work using prompt engineering across multiple
+                        generative AI tools.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section class="section">
+            <div class="section-title">Projects</div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Browser Control Agent with Reinforcement Learning</span>
+                    <span class="project-link"><a href="https://github.com/Shaktisinhchavda/browser-agent-rl"
+                            target="_blank">GitHub ↗</a></span>
+                </div>
+                <div class="entry-tech">PyTorch, HuggingFace TRL, LoRA, GRPO, BrowserGym, Docker</div>
+                <ul>
+                    <li>Fine-tuned Qwen2.5-0.5B for web navigation using SFT followed by GRPO, raising accuracy from a
+                        25% zero-shot baseline to 100% on the project's BrowserGym test suite.</li>
+                    <li>Built the Docker training setup and custom reward functions to run on a single 4 GB VRAM GPU.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">WebMorph AI — Visual Web Editor</span>
+                    <span class="project-link"><a href="https://github.com/Shaktisinhchavda/webmorph"
+                            target="_blank">GitHub ↗</a></span>
+                </div>
+                <div class="entry-tech">Next.js, FastAPI, Playwright, Gemini API, Ollama, TypeScript</div>
+                <ul>
+                    <li>Built a visual web editor that turns plain-English UI requests into live page updates using
+                        Gemini Flash or local models through Ollama.</li>
+                    <li>Created a CSS patching system that changes only the requested styles without breaking the page
+                        layout or interactive elements.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">VizDataAI — Natural Language Data Analytics</span>
+                    <span class="project-link"><a href="https://github.com/Shaktisinhchavda/VizDataAI"
+                            target="_blank">GitHub ↗</a></span>
+                </div>
+                <div class="entry-tech">FastAPI, LangChain, Multi-Agent Systems, Pandas, Matplotlib</div>
+                <ul>
+                    <li>Built a multi-agent analytics tool that takes a plain-English question and handles data queries,
+                        transformations, and chart generation.</li>
+                    <li>Added local model support through Ollama so sensitive data can be analyzed offline.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section class="section">
+            <div class="section-title">Technical Skills</div>
+            <div class="skills-grid">
+                <span class="skill-label">Languages</span>
+                <span class="skill-value">Python, SQL, JavaScript, TypeScript</span>
+
+                <span class="skill-label">AI / ML</span>
+                <span class="skill-value">PyTorch, TensorFlow, HuggingFace Transformers, Scikit-learn, OpenCV</span>
+
+                <span class="skill-label">LLMs / GenAI</span>
+                <span class="skill-value">LLM Fine-Tuning (SFT, LoRA, QLoRA), GRPO, RAG, AI Evaluation &amp;
+                    Benchmarking, LangChain, LangGraph, CrewAI, Google ADK, Multi-Agent Systems</span>
+
+                <span class="skill-label">Infrastructure</span>
+                <span class="skill-value">FastAPI, Docker, Git, GitHub Actions, PostgreSQL, FAISS, ChromaDB,
+                    Ollama</span>
+            </div>
+        </section>
+
+        <!-- ===== EDUCATION ===== -->
+        <section class="section">
+            <div class="section-title">Education</div>
+            <div class="education-line">
+                <strong>B.Tech, Artificial Intelligence &amp; Machine Learning</strong>
+                &nbsp;—&nbsp; L.D. College of Engineering, Ahmedabad
+                &nbsp;&nbsp;|&nbsp;&nbsp; 2023 – 2027 &nbsp;&nbsp;|&nbsp;&nbsp; CGPA: 7.9 / 10
+            </div>
+        </section>
+
+    </div>
+</body>
+
+</html>

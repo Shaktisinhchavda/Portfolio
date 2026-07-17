@@ -2,28 +2,28 @@
 
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
-import { HiStar, HiLightningBolt, HiCode } from "react-icons/hi";
+import { HiStar, HiLightningBolt, HiChip } from "react-icons/hi";
 
 const achievements = [
   {
     icon: <HiLightningBolt size={24} />,
     title: "100% BrowserGym Benchmark",
     description:
-      "Achieved state-of-the-art accuracy with a 0.5B-parameter model on autonomous web navigation tasks.",
+      "Improved Qwen2.5-0.5B from a 25% zero-shot baseline to 100% accuracy on the project's BrowserGym test suite.",
     color: "var(--color-accent-plum)",
   },
   {
     icon: <HiStar size={24} />,
-    title: "Deepfake Research Breakthrough",
+    title: "AI Benchmark Contributor",
     description:
-      "Built domain-adversarial detection framework with 15% cross-domain accuracy gain; 10K+ curated evaluation samples.",
+      "Creates and reviews measurable benchmark tasks for evaluating AI systems at Ambiguity Labs.",
     color: "var(--color-accent-rose)",
   },
   {
-    icon: <HiCode size={24} />,
-    title: "Open Source Contributor",
+    icon: <HiChip size={24} />,
+    title: "Efficient RL Training",
     description:
-      "Maintained 6+ public AI/ML repositories on GitHub with production-quality documentation.",
+      "Built a Dockerized SFT and GRPO training setup that runs on a single 4 GB VRAM GPU.",
     color: "var(--color-accent-lavender)",
   },
 ];

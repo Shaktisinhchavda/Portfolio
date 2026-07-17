@@ -33,16 +33,16 @@ export default function About() {
             
             {/* Intro Paragraph — matches resume summary */}
             <p className="text-lg sm:text-xl text-[var(--color-text-muted)] font-light leading-relaxed">
-              AI/ML Engineer with hands-on experience in <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)] font-semibold">LLM fine-tuning (SFT, LoRA, QLoRA, GRPO)</span>, Reinforcement Learning, <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-rose)] to-[var(--color-accent-lavender)] font-semibold">Retrieval-Augmented Generation (RAG)</span>, and multi-agent system design. Skilled in building end-to-end ML pipelines — from model training and optimization to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-lavender)] to-[var(--color-accent-plum)] font-semibold">production deployment</span> using FastAPI, Docker, and REST APIs.
+              AI engineer and final-year B.Tech student with hands-on experience in <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)] font-semibold">LLM fine-tuning and reinforcement learning</span>, AI agents, and model evaluation. Currently creating and reviewing <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-accent-rose)] to-[var(--color-accent-lavender)] font-semibold">AI benchmark tasks at Ambiguity Labs</span>, while building practical AI tools for browser automation, web editing, and data analysis.
             </p>
             
             {/* Highlight Grid */}
             <div className="space-y-5 pt-4">
               {[
                 { icon: <HiSparkles />, text: "LLM Fine-Tuning & Reinforcement Learning" },
-                { icon: <HiBeaker />, text: "RAG & Multi-Agent System Design" },
-                { icon: <HiServer />, text: "Production ML Pipelines & Deployment" },
-                { icon: <HiAcademicCap />, text: "B.Tech AI/ML — LDCE, CGPA: 8.3/10" },
+                { icon: <HiBeaker />, text: "AI Evaluation & Benchmarking" },
+                { icon: <HiServer />, text: "AI Agents & Multi-Agent Systems" },
+                { icon: <HiAcademicCap />, text: "B.Tech AI/ML — LDCE, CGPA: 7.9/10" },
               ].map((item, idx) => (
                 <motion.div 
                   key={idx}
@@ -65,9 +65,9 @@ export default function About() {
             {/* Key Metrics from resume */}
             <div className="grid grid-cols-3 gap-4 pt-4">
               {[
-                { metric: "100%", label: "BrowserGym Accuracy" },
-                { metric: "20%", label: "Latency Reduction" },
-                { metric: "15%", label: "Cross-Domain Gain" },
+                { metric: "100%", label: "BrowserGym Test Accuracy" },
+                { metric: "2", label: "AI Internships" },
+                { metric: "4 GB", label: "VRAM Training Setup" },
               ].map((stat, idx) => (
                 <motion.div
                   key={idx}
@@ -113,7 +113,7 @@ export default function About() {
                   SC
                 </div>
                 <div className="px-3 py-1 rounded-full bg-white/60 border border-gray-200 text-xs font-semibold text-[var(--color-text-muted)] backdrop-blur-md shadow-sm">
-                  AI/ML Engineer
+                  AI Engineer
                 </div>
               </div>
 

@@ -9,7 +9,7 @@ const projects = [
     title: "Browser Control Agent with RL",
     subtitle: "Autonomous Web Navigation via Reinforcement Learning",
     description:
-      "Fine-tuned Qwen2.5-0.5B for autonomous web navigation using a two-phase pipeline (SFT warm-up → GRPO), achieving 100% task accuracy on BrowserGym benchmarks — 4× improvement over zero-shot baseline. Dockerized end-to-end RL training pipeline with custom reward shaping, optimized for a single 4 GB VRAM GPU.",
+      "Fine-tuned Qwen2.5-0.5B for web navigation using SFT followed by GRPO, raising accuracy from a 25% zero-shot baseline to 100% on the project's BrowserGym test suite. Built the Docker training setup and custom reward functions to run on a single 4 GB VRAM GPU.",
     tech: ["PyTorch", "HuggingFace TRL", "LoRA", "GRPO", "BrowserGym", "Docker"],
     github: "https://github.com/Shaktisinhchavda/browser-agent-rl",
     color: "var(--color-accent-plum)",
@@ -18,7 +18,7 @@ const projects = [
     title: "WebMorph AI",
     subtitle: "AI-Powered Visual Web Editor",
     description:
-      "Production-ready AI web editor that translates natural language instructions into real-time UI modifications using Gemini Flash and local LLMs, processing 50+ concurrent edit sessions. Features a non-destructive JSON style-patching engine with intelligent element bubbling, preserving complex DOM structures.",
+      "Built a visual web editor that turns plain-English UI requests into live page updates using Gemini Flash or local models through Ollama. Created a CSS patching system that changes only the requested styles without breaking the page layout or interactive elements.",
     tech: ["Next.js", "FastAPI", "Playwright", "Gemini API", "Ollama", "TypeScript"],
     github: "https://github.com/Shaktisinhchavda/webmorph",
     color: "var(--color-accent-lavender)",
@@ -27,19 +27,10 @@ const projects = [
     title: "VizDataAI",
     subtitle: "Natural Language Data Analytics Platform",
     description:
-      "AI-powered data analytics platform enabling natural language querying, manipulation, and visualization via a multi-agent LangChain architecture — 40% faster than single-agent baseline. Integrated local LLM inference (Ollama) for fully offline, privacy-preserving enterprise data analysis with automated chart generation.",
+      "Built a multi-agent analytics tool that takes a plain-English question and handles data queries, transformations, and chart generation. Added local model support through Ollama so sensitive data can be analyzed offline.",
     tech: ["FastAPI", "LangChain", "Multi-Agent Systems", "Pandas", "Matplotlib"],
     github: "https://github.com/Shaktisinhchavda/VizDataAI",
     color: "var(--color-accent-rose)",
-  },
-  {
-    title: "Deepfake Detection Research",
-    subtitle: "Cross-Domain Manipulated Media Detection",
-    description:
-      "Deep learning framework for manipulated media detection using domain-adversarial training, improving cross-domain accuracy by 15% on unseen data distributions. Curated 10,000+ sample dataset spanning FaceSwap, Face2Face, and NeuralTextures generation techniques for robust evaluation.",
-    tech: ["TensorFlow", "GANs", "Domain-Adversarial Networks", "OpenCV"],
-    github: "https://github.com/Shaktisinhchavda/DFD-Research",
-    color: "var(--color-accent-champagne)",
   },
 ];
 

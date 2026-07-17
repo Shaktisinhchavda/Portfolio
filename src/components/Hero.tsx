@@ -49,7 +49,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           className="text-lg sm:text-xl md:text-[1.35rem] text-[var(--color-text-muted)] mb-3 font-medium tracking-wide text-center"
         >
-          AI/ML Engineer  •  Full Stack AI Developer  •  LLM &amp; RL Specialist
+          AI Engineer  •  LLM Fine-Tuning  •  AI Agents &amp; Evaluation
         </motion.p>
 
         {/* Subtext */}
@@ -59,7 +59,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
           className="text-base sm:text-lg lg:text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto mb-12 font-light leading-relaxed"
         >
-          AI isn&apos;t the destination, Autonomy is!
+          Building and evaluating intelligent systems that learn, reason, and act.
         </motion.p>
 
         {/* CTAs */}

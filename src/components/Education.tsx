@@ -36,10 +36,10 @@ export default function Education() {
             </div>
             <div className="flex flex-col items-end gap-2">
               <span className="px-3 py-1 text-xs font-semibold rounded-full bg-[var(--color-accent-lavender)]/15 text-[var(--color-accent-plum)] border border-[var(--color-accent-lavender)]/30">
-                July 2023 – July 2027
+                2023 – 2027
               </span>
               <span className="px-3 py-1 text-xs font-bold rounded-full bg-gradient-to-r from-[var(--color-accent-plum)] to-[var(--color-accent-rose)] text-white shadow-sm">
-                CGPA: 8.3/10
+                CGPA: 7.9/10
               </span>
             </div>
           </div>

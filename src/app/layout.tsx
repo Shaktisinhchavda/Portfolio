@@ -16,9 +16,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Shaktisinh Chavda | AI/ML Engineer & Full Stack AI Developer",
+  title: "Shaktisinh Chavda | AI Engineer",
   description:
-    "Portfolio of Shaktisinh Chavda — AI/ML Engineer specializing in LLM fine-tuning (SFT, LoRA, GRPO), Reinforcement Learning, RAG, multi-agent systems, and production ML pipelines. Building cutting-edge AI solutions.",
+    "Portfolio of Shaktisinh Chavda — AI engineer working on LLM fine-tuning, reinforcement learning, AI agents, model evaluation, and benchmarking.",
   keywords: [
     "AI Engineer",
     "ML Engineer",
@@ -27,6 +27,8 @@ export const metadata: Metadata = {
     "Reinforcement Learning",
     "RAG",
     "Multi-Agent Systems",
+    "AI Evaluation",
+    "AI Benchmarking",
     "Full Stack AI Developer",
     "NLP",
     "Deep Learning",
@@ -35,9 +37,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Shaktisinh Chavda" }],
   openGraph: {
-    title: "Shaktisinh Chavda | AI/ML Engineer & Full Stack AI Developer",
+    title: "Shaktisinh Chavda | AI Engineer",
     description:
-      "AI/ML Engineer building production-grade LLM systems, RL agents, and multi-agent architectures.",
+      "AI engineer building and evaluating LLM systems, reinforcement-learning agents, and practical AI tools.",
     type: "website",
   },
 };

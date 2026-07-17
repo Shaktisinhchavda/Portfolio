@@ -7,15 +7,13 @@ import {
   SiTensorflow,
   SiScikitlearn,
   SiFastapi,
-  SiFlask,
   SiGit,
   SiDocker,
   SiGithub,
-  SiNextdotjs,
   SiPostgresql,
   SiOpencv,
   SiJavascript,
-  SiHtml5,
+  SiTypescript,
 } from "react-icons/si";
 import {
   HiCube,
@@ -28,6 +26,7 @@ import {
   HiCode,
   HiChip,
   HiGlobeAlt,
+  HiBeaker,
 } from "react-icons/hi";
 
 const skillCategories = [
@@ -40,7 +39,7 @@ const skillCategories = [
       { name: "Python", icon: <SiPython size={20} /> },
       { name: "SQL", icon: <HiDatabase size={20} /> },
       { name: "JavaScript", icon: <SiJavascript size={20} /> },
-      { name: "HTML/CSS", icon: <SiHtml5 size={20} /> },
+      { name: "TypeScript", icon: <SiTypescript size={20} /> },
     ],
   },
   {
@@ -51,10 +50,8 @@ const skillCategories = [
     skills: [
       { name: "PyTorch", icon: <SiPytorch size={20} /> },
       { name: "TensorFlow", icon: <SiTensorflow size={20} /> },
-      { name: "Keras", icon: <HiChip size={20} /> },
       { name: "scikit-learn", icon: <SiScikitlearn size={20} /> },
       { name: "HuggingFace Transformers", icon: <HiCube size={20} /> },
-      { name: "HuggingFace TRL", icon: <HiCog size={20} /> },
       { name: "OpenCV", icon: <SiOpencv size={20} /> },
     ],
   },
@@ -68,9 +65,9 @@ const skillCategories = [
       { name: "LangChain", icon: <HiLink size={20} /> },
       { name: "LangGraph", icon: <HiShare size={20} /> },
       { name: "RAG", icon: <HiCode size={20} /> },
-      { name: "Prompt Engineering", icon: <HiCube size={20} /> },
       { name: "Fine-Tuning (SFT, LoRA, QLoRA)", icon: <HiCog size={20} /> },
-      { name: "GRPO / RLHF", icon: <HiChip size={20} /> },
+      { name: "GRPO", icon: <HiChip size={20} /> },
+      { name: "AI Evaluation & Benchmarking", icon: <HiBeaker size={20} /> },
       { name: "Multi-Agent Systems", icon: <HiUserGroup size={20} /> },
       { name: "CrewAI", icon: <HiUserGroup size={20} /> },
       { name: "Google ADK", icon: <HiGlobeAlt size={20} /> },
@@ -83,16 +80,12 @@ const skillCategories = [
     iconColor: "text-[var(--color-accent-plum)]",
     skills: [
       { name: "FastAPI", icon: <SiFastapi size={20} /> },
-      { name: "Flask", icon: <SiFlask size={20} /> },
-      { name: "REST APIs", icon: <HiCode size={20} /> },
       { name: "Docker", icon: <SiDocker size={20} /> },
       { name: "Git", icon: <SiGit size={20} /> },
       { name: "GitHub Actions", icon: <SiGithub size={20} /> },
       { name: "FAISS", icon: <HiDatabase size={20} /> },
       { name: "ChromaDB", icon: <HiDatabase size={20} /> },
       { name: "PostgreSQL", icon: <SiPostgresql size={20} /> },
-      { name: "Next.js", icon: <SiNextdotjs size={20} /> },
-      { name: "Playwright", icon: <HiGlobeAlt size={20} /> },
       { name: "Ollama", icon: <HiCube size={20} /> },
     ],
   },
