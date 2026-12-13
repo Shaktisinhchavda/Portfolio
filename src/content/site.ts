@@ -14,7 +14,6 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/connectshaktisinh/",
     kaggle: "https://www.kaggle.com/shaktisinhchavda",
   },
-  resume: "/Shaktisinh_Chavda_Resume.pdf",
   status: "Shipping Right Hand at SaarthiOS",
   timezone: "Asia/Kolkata",
 };

@@ -79,11 +79,6 @@ const INTENTS: Intent[] = [
     section: "experience",
   },
   {
-    keys: ["resume", "cv"],
-    reply: "The resume is one click away, top of the page or in the contact section.",
-    section: "contact",
-  },
-  {
     keys: ["contact", "email", "hire", "reach", "linkedin", "available", "freelance", "talk to him", "connect"],
     reply: "Email is the fastest way in. It is on screen now.",
     section: "contact",

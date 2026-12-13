@@ -10,7 +10,6 @@ import {
   LinkedinLogo,
   ChartLineUp,
   Check,
-  FilePdf,
 } from "@phosphor-icons/react";
 import { profile, projects, flagship, spans } from "@/content/site";
 import { goSection as scrollToId } from "./field/store";
@@ -109,9 +108,6 @@ export default function CommandPalette() {
                   <Command.Item onSelect={copy} className={itemCls} keywords={["email", "mail"]}>
                     {copied ? <Check size={16} className="text-sig" /> : <Copy size={16} />}
                     {copied ? "Copied" : `Copy ${profile.email}`}
-                  </Command.Item>
-                  <Command.Item onSelect={() => ext(profile.resume)} className={itemCls} keywords={["cv", "pdf"]}>
-                    <FilePdf size={16} /> Resume, PDF
                   </Command.Item>
                   <Command.Item onSelect={() => ext(profile.links.linkedin)} className={itemCls}>
                     <LinkedinLogo size={16} /> LinkedIn

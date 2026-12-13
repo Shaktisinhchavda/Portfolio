@@ -1,6 +1,5 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
 import { motionValue } from "framer-motion";
 
 export const CHAPTERS = [
@@ -41,27 +40,5 @@ export const setEnergy = (f: () => number) => {
 /** Old section ids (voice agent, command menu) map to their chapter. */
 export function goSection(id: string) {
   const i = CHAPTERS.findIndex((c) => (c.sections as readonly string[]).includes(id));
-  if (i >= 0) {
-    setResume(false);
-    goChapter(i);
-  }
+  if (i >= 0) goChapter(i);
 }
-
-// The plain resume sheet.
-let resume = false;
-const subs = new Set<() => void>();
-export function setResume(v: boolean) {
-  resume = v;
-  subs.forEach((f) => f());
-}
-export function useResume() {
-  return useSyncExternalStore(
-    (f) => {
-      subs.add(f);
-      return () => subs.delete(f);
-    },
-    () => resume,
-    () => false
-  );
-}
-export const isResumeOpen = () => resume;

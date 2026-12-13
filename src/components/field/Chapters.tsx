@@ -6,7 +6,7 @@ import { ArrowUpRight, Play } from "@phosphor-icons/react";
 import { education, flagship, more, profile, projects, rightHand, roles } from "@/content/site";
 import Ask from "./Ask";
 import Message from "./Message";
-import { CHAPTERS, LAST, goChapter, progress, setFocus, setResume } from "./store";
+import { CHAPTERS, LAST, goChapter, progress, setFocus } from "./store";
 
 // Every chapter is a scene: a heading cut in like a sword stroke, then the
 // details set directly on the night, no boxes. House rule: no dashes in visible copy.
@@ -545,9 +545,6 @@ function Bond() {
           <button onClick={copy} className={act} aria-label={`Copy ${profile.email}`}>
             {copied ? "Copied" : profile.email}
           </button>
-          <a href={profile.resume} target="_blank" rel="noreferrer" className={act}>
-            Resume <ArrowUpRight size={11} />
-          </a>
           <button onClick={() => setAsk((x) => !x)} aria-expanded={ask} className={act}>
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-cut" /> {ask ? "Close the voice agent" : "Talk to my voice agent"}
           </button>
@@ -622,9 +619,6 @@ function Top() {
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-sig" />
             {profile.status}
           </span>
-          <button onClick={() => setResume(true)} className="label border border-ink/40 px-3 py-2 text-[10.5px] text-ink transition-colors hover:border-ink">
-            Resume
-          </button>
           <button onClick={() => goChapter(LAST)} className="label bg-ink px-3 py-2 text-[10.5px] text-bg transition-colors hover:bg-sig hover:text-sig-ink">
             Contact
           </button>

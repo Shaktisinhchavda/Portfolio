@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { CHAPTERS, LAST, clampCh, field, isResumeOpen, progress } from "./store";
+import { CHAPTERS, LAST, clampCh, field, progress } from "./store";
 import { builds, chaos, funnel, katana, landscape, network, party, torii, type Formation } from "./formations";
 
 // About a hundred thousand points that fly between formations, one per chapter.
@@ -194,7 +194,7 @@ export default function Field() {
       clearTimeout(idle);
       idle = window.setTimeout(snap, 170);
     };
-    const owns = (t: EventTarget | null) => isResumeOpen() || !!(t as Element | null)?.closest?.("[data-own-scroll], [cmdk-root]");
+    const owns = (t: EventTarget | null) => !!(t as Element | null)?.closest?.("[data-own-scroll], [cmdk-root]");
     const onWheel = (e: WheelEvent) => {
       if (owns(e.target)) return;
       const d = e.deltaMode === 1 ? e.deltaY * 30 : e.deltaY;
@@ -222,7 +222,7 @@ export default function Field() {
       touching = false;
     };
     const onKey = (e: KeyboardEvent) => {
-      if (isResumeOpen() || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
       if ((e.target as Element).closest?.("input, textarea, [cmdk-root]")) return;
       const k = e.key;
       if (k === "ArrowDown" || k === "PageDown" || k === " " || k === "ArrowRight") {
