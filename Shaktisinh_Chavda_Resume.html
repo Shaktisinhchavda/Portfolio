@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shaktisinh Chavda — AI Engineer</title>
+    <title>Shaktisinh Chavda, AI Product Engineer</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         /* ===== Reset & Base ===== */
@@ -163,7 +163,7 @@
         }
 
         .entry li::before {
-            content: "–";
+            content: "•";
             position: absolute;
             left: 0;
             color: #888;
@@ -227,6 +227,14 @@
             }
         }
 
+    @media print {
+        .resume { padding: 22px 34px 14px 34px; }
+        .header { margin-bottom: 10px; padding-bottom: 9px; }
+        .section { margin-bottom: 9px; }
+        .entry { margin-bottom: 6px; }
+        .entry li { line-height: 1.38; margin-bottom: 2px; font-size: 9pt; }
+        .summary p, .skills-grid, .education-line { font-size: 9pt; }
+    }
         @page {
             size: A4;
             margin: 0;
@@ -236,11 +244,9 @@
 
 <body>
     <div class="resume">
-
-        <!-- ===== HEADER ===== -->
-        <header class="header">
+        <div class="header">
             <h1>Shaktisinh Chavda</h1>
-            <div class="subtitle">AI Engineer</div>
+            <div class="subtitle">AI Product Engineer | Agents, Voice AI, LLM Fine-Tuning, Evaluation</div>
             <div class="contact-row">
                 <a href="mailto:connectshaktisinh@gmail.com">connectshaktisinh@gmail.com</a>
                 <span class="sep">|</span>
@@ -248,134 +254,106 @@
                 <span class="sep">|</span>
                 <span>Ahmedabad, India</span>
                 <span class="sep">|</span>
-                <a href="https://linkedin.com/in/connectshaktisinh" target="_blank">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/connectshaktisinh/" target="_blank">LinkedIn</a>
                 <span class="sep">|</span>
                 <a href="https://github.com/Shaktisinhchavda" target="_blank">GitHub</a>
                 <span class="sep">|</span>
                 <a href="https://www.shaktisinh.engineer" target="_blank">shaktisinh.engineer</a>
             </div>
-        </header>
+        </div>
 
-        <!-- ===== SUMMARY ===== -->
-        <section class="section summary">
+        <div class="section summary">
             <div class="section-title">Summary</div>
-            <p>
-                AI engineer and final-year B.Tech student with hands-on experience in LLM fine-tuning,
-                reinforcement learning, AI agents, and model evaluation. Currently creating and reviewing AI benchmark
-                tasks at Ambiguity Labs. Built a browser automation agent that improved from 25% to 100% accuracy on the
-                project's BrowserGym test suite, along with AI tools for web editing and data analysis.
-            </p>
-        </section>
+            <p>AI product engineer building agentic software at SaarthiOS. Hands-on across real-time voice agents,
+            benchmark design for frontier models, and RL on small models: trained a 0.5B model with SFT and GRPO on a
+            single 4 GB GPU to operate a live web page.</p>
+        </div>
 
-        <!-- ===== EXPERIENCE ===== -->
-        <section class="section">
+        <div class="section">
             <div class="section-title">Experience</div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">AI Research Intern — Ambiguity Labs (Remote)</span>
-                    <span class="entry-meta">Jun 2026 – Present</span>
+                    <div><span class="entry-title">AI Product Engineer, SaarthiOS</span></div>
+                    <span class="entry-meta">Sep 2026 - Present | Remote</span>
                 </div>
                 <ul>
-                    <li>Create and submit benchmark tasks used to test AI systems, with clear instructions and
-                        measurable pass/fail criteria.</li>
-                    <li>Review tasks submitted by other contributors to catch unclear requirements, incorrect results,
-                        inconsistent difficulty, and gaps in evaluation.</li>
+                    <li>Building Right Hand, an AI chief of staff that turns a company's mailboxes into a working desk: brief, obligations, wiki, cited answers and agent-written next moves.</li>
+                    <li>Built Ask, an agentic RAG over the desk (pgvector, full-text and trigram hybrid search) where every citation is checked against what was read.</li>
+                    <li>Made AI co-workers form from each desk's own tasks, each with a generated job description and SOP; rewrote next-move generation to decide who acts first and read every open thread.</li>
+                    <li>Ran every desk on a self-hosted open-weight model alongside hosted models; built Google Workspace per-app access in SaarthiOS Connect.</li>
                 </ul>
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">AI Engineer Intern — Unada Pvt. Ltd., Ahmedabad</span>
-                    <span class="entry-meta">Mar 2026 – Apr 2026</span>
+                    <div><span class="entry-title">AI/ML Intern, SalesAgents AI</span></div>
+                    <span class="entry-meta">Aug 2026 - Sep 2026 | Remote</span>
                 </div>
                 <ul>
-                    <li>Improved AI-generated construction progress reports through context engineering and replaced
-                        hardcoded report parameters with configurable settings.</li>
-                    <li>Created image and video assets for client work using prompt engineering across multiple
-                        generative AI tools.</li>
+                    <li>Worked across a real-time voice stack for multilingual sales agents (English, Hindi, Hinglish): speech-to-text, voice activity detection and turn-taking, the LLM action layer, and text-to-speech.</li>
+                    <li>Wrote and iterated prompts for the model nodes behind every call (turn detection, the conversation and action prompt, post-call analysis), tuning replies to follow sales scripts, handle objections and stay short when spoken.</li>
                 </ul>
             </div>
-        </section>
+            <div class="entry">
+                <div class="entry-header">
+                    <div><span class="entry-title">AI Research Intern, Ambiguity Labs</span></div>
+                    <span class="entry-meta">Jun 2026 - Aug 2026 | Remote</span>
+                </div>
+                <ul>
+                    <li>Authored benchmark tasks for evaluating frontier AI systems, with clear instructions and measurable pass/fail criteria.</li>
+                    <li>Reviewed other contributors' tasks for unclear requirements, wrong reference results, uneven difficulty and gaps in grading.</li>
+                </ul>
+            </div>
+        </div>
 
-        <!-- ===== PROJECTS ===== -->
-        <section class="section">
+        <div class="section">
             <div class="section-title">Projects</div>
-
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">Browser Control Agent with Reinforcement Learning</span>
-                    <span class="project-link"><a href="https://github.com/Shaktisinhchavda/browser-agent-rl"
-                            target="_blank">GitHub ↗</a></span>
+                    <div><span class="entry-title">Browser Control Agent with Reinforcement Learning</span> <span class="project-link"><a href="https://github.com/Shaktisinhchavda/browser-agent-rl" target="_blank">GitHub</a></span></div>
+                    <span class="entry-meta">PyTorch, HF TRL, LoRA, GRPO, BrowserGym, Playwright, FastAPI, Docker</span>
                 </div>
-                <div class="entry-tech">PyTorch, HuggingFace TRL, LoRA, GRPO, BrowserGym, Docker</div>
                 <ul>
-                    <li>Fine-tuned Qwen2.5-0.5B for web navigation using SFT followed by GRPO, raising accuracy from a
-                        25% zero-shot baseline to 100% on the project's BrowserGym test suite.</li>
-                    <li>Built the Docker training setup and custom reward functions to run on a single 4 GB VRAM GPU.
-                    </li>
+                    <li>Trained Qwen2.5-0.5B-Instruct (LoRA) to operate a live web page from the accessibility tree, with an SFT warmup followed by GRPO, on a single 4 GB VRAM GPU.</li>
+                    <li>Designed a reward ladder (format, valid action, winning click) so GRPO gets signal before the first success; ran BrowserGym in its own FastAPI container. Solved 10 of 10 MiniWoB click-test episodes.</li>
                 </ul>
             </div>
-
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">WebMorph AI — Visual Web Editor</span>
-                    <span class="project-link"><a href="https://github.com/Shaktisinhchavda/webmorph"
-                            target="_blank">GitHub ↗</a></span>
+                    <div><span class="entry-title">WebMorph, AI Visual Web Editor</span> <span class="project-link"><a href="https://github.com/Shaktisinhchavda/webmorph" target="_blank">GitHub</a></span></div>
+                    <span class="entry-meta">Next.js, FastAPI, Playwright, Gemini, Ollama</span>
                 </div>
-                <div class="entry-tech">Next.js, FastAPI, Playwright, Gemini API, Ollama, TypeScript</div>
                 <ul>
-                    <li>Built a visual web editor that turns plain-English UI requests into live page updates using
-                        Gemini Flash or local models through Ollama.</li>
-                    <li>Created a CSS patching system that changes only the requested styles without breaking the page
-                        layout or interactive elements.</li>
+                    <li>Click any element on a live website and describe the change; Playwright proxies the page and a bridge script tags every node.</li>
+                    <li>The model returns a small JSON patch of styles, text and attributes instead of rewriting HTML, so edits cannot break the page and cost fewer tokens.</li>
                 </ul>
             </div>
-
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">VizDataAI — Natural Language Data Analytics</span>
-                    <span class="project-link"><a href="https://github.com/Shaktisinhchavda/VizDataAI"
-                            target="_blank">GitHub ↗</a></span>
+                    <div><span class="entry-title">VizData AI, Conversational Spreadsheet</span> <span class="project-link"><a href="https://github.com/Shaktisinhchavda/VizDataAI" target="_blank">GitHub</a></span></div>
+                    <span class="entry-meta">FastAPI, CrewAI, Pandas, Matplotlib, Ollama (Qwen 2.5 7B)</span>
                 </div>
-                <div class="entry-tech">FastAPI, LangChain, Multi-Agent Systems, Pandas, Matplotlib</div>
                 <ul>
-                    <li>Built a multi-agent analytics tool that takes a plain-English question and handles data queries,
-                        transformations, and chart generation.</li>
-                    <li>Added local model support through Ollama so sensitive data can be analyzed offline.</li>
+                    <li>Two-agent design on a local 7B model: a Data Manager with twelve tools edits the sheet, a separate Analyst works on a copy so questions can never change data.</li>
+                    <li>Bulk edits run as one generated pandas script instead of long tool chains, which small local models handle poorly.</li>
                 </ul>
             </div>
-        </section>
+        </div>
 
-        <!-- ===== SKILLS ===== -->
-        <section class="section">
+        <div class="section">
             <div class="section-title">Technical Skills</div>
             <div class="skills-grid">
-                <span class="skill-label">Languages</span>
-                <span class="skill-value">Python, SQL, JavaScript, TypeScript</span>
-
-                <span class="skill-label">AI / ML</span>
-                <span class="skill-value">PyTorch, TensorFlow, HuggingFace Transformers, Scikit-learn, OpenCV</span>
-
-                <span class="skill-label">LLMs / GenAI</span>
-                <span class="skill-value">LLM Fine-Tuning (SFT, LoRA, QLoRA), GRPO, RAG, AI Evaluation &amp;
-                    Benchmarking, LangChain, LangGraph, CrewAI, Google ADK, Multi-Agent Systems</span>
-
-                <span class="skill-label">Infrastructure</span>
-                <span class="skill-value">FastAPI, Docker, Git, GitHub Actions, PostgreSQL, FAISS, ChromaDB,
-                    Ollama</span>
+                <span class="skill-label">Languages</span><span class="skill-value">Python, TypeScript, JavaScript, SQL</span>
+                <span class="skill-label">Models</span><span class="skill-value">PyTorch, HF Transformers, TRL, SFT, LoRA / QLoRA, GRPO, TensorFlow, scikit-learn, OpenCV</span>
+                <span class="skill-label">Agents / LLMs</span><span class="skill-value">LangGraph, LangChain, CrewAI, Google ADK, MCP, RAG, evals and benchmarking, voice (STT, VAD, TTS)</span>
+                <span class="skill-label">Infrastructure</span><span class="skill-value">FastAPI, Next.js, Playwright, Docker, PostgreSQL, pgvector, FAISS, ChromaDB, Neo4j, Ollama, GitHub Actions</span>
             </div>
-        </section>
+        </div>
 
-        <!-- ===== EDUCATION ===== -->
-        <section class="section">
+        <div class="section">
             <div class="section-title">Education</div>
-            <div class="education-line">
-                <strong>B.Tech, Artificial Intelligence &amp; Machine Learning</strong>
-                &nbsp;—&nbsp; L.D. College of Engineering, Ahmedabad
-                &nbsp;&nbsp;|&nbsp;&nbsp; 2023 – 2027 &nbsp;&nbsp;|&nbsp;&nbsp; CGPA: 7.9 / 10
-            </div>
-        </section>
-
+            <div class="education-line"><strong>B.Tech, Artificial Intelligence &amp; Machine Learning</strong>, L.D. College of Engineering, Ahmedabad
+            &nbsp;|&nbsp; 2023 - 2027 &nbsp;|&nbsp; CGPA: 7.9 / 10</div>
+        </div>
     </div>
 </body>
-
 </html>

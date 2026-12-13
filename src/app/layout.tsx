@@ -1,87 +1,49 @@
-import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Archivo, Doto, JetBrains_Mono, Noto_Sans_JP } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import ThemeProvider from "@/components/ThemeProvider";
+import CommandPalette from "@/components/CommandPalette";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-});
+const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
+const jet = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jet", display: "swap" });
+const jp = Noto_Sans_JP({ weight: ["900"], subsets: ["latin"], preload: false, variable: "--font-jp", display: "swap" });
+const doto = Doto({ subsets: ["latin"], axes: ["ROND"], variable: "--font-doto", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Shaktisinh Chavda | AI Engineer",
+  metadataBase: new URL("https://www.shaktisinh.engineer"),
+  title: "Shaktisinh Chavda | AI Product Engineer",
   description:
-    "Portfolio of Shaktisinh Chavda — AI engineer working on LLM fine-tuning, reinforcement learning, AI agents, model evaluation, and benchmarking.",
+    "AI product engineer at SaarthiOS. Voice agents, agentic enterprise software and RL-tuned language models.",
   keywords: [
-    "AI Engineer",
-    "ML Engineer",
-    "Machine Learning",
-    "LLM Fine-Tuning",
-    "Reinforcement Learning",
-    "RAG",
-    "Multi-Agent Systems",
-    "AI Evaluation",
-    "AI Benchmarking",
-    "Full Stack AI Developer",
-    "NLP",
-    "Deep Learning",
-    "Portfolio",
     "Shaktisinh Chavda",
+    "AI Engineer",
+    "AI Product Engineer",
+    "Voice AI",
+    "LLM Agents",
+    "GRPO",
+    "Reinforcement Learning",
+    "LLM Fine-Tuning",
+    "AI Evaluation",
   ],
   authors: [{ name: "Shaktisinh Chavda" }],
   openGraph: {
-    title: "Shaktisinh Chavda | AI Engineer",
-    description:
-      "AI engineer building and evaluating LLM systems, reinforcement-learning agents, and practical AI tools.",
+    title: "Shaktisinh Chavda | AI Product Engineer",
+    description: "I build AI that listens, acts, and gets measured.",
     type: "website",
+    url: "https://www.shaktisinh.engineer",
   },
+  twitter: { card: "summary_large_image" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: "#08070b",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
-      <head>
-        {/* Prevent flash of wrong theme */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  var theme = localStorage.getItem('theme');
-                  if (theme === 'light') {
-                    document.documentElement.classList.remove('dark');
-                  } else {
-                    document.documentElement.classList.add('dark');
-                  }
-                } catch(e) {
-                  document.documentElement.classList.add('dark');
-                }
-              })();
-            `,
-          }}
-        />
-      </head>
-      <body
-        className={`${inter.variable} ${spaceGrotesk.variable} antialiased overflow-x-hidden`}
-      >
-        <ThemeProvider>
-          <div className="flex flex-col min-h-screen overflow-hidden">
-            <Navbar />
-            <main className="flex-grow w-full overflow-hidden">{children}</main>
-            <Footer />
-          </div>
-        </ThemeProvider>
+    <html lang="en" className={`${archivo.variable} ${jet.variable} ${doto.variable} ${jp.variable}`}>
+      <body className="ink overflow-hidden">
+        <CommandPalette />
+        {children}
       </body>
     </html>
   );

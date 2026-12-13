@@ -1,23 +1,15 @@
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Skills from "@/components/Skills";
-import Projects from "@/components/Projects";
-import Experience from "@/components/Experience";
-import Education from "@/components/Education";
-import Achievements from "@/components/Achievements";
-import Contact from "@/components/Contact";
+import Field from "@/components/field/Field";
+import Chapters from "@/components/field/Chapters";
+import Resume from "@/components/field/Resume";
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Experience />
-      <Education />
-      <Achievements />
-      <Contact />
+      <Field />
+      <div aria-hidden className="vignette pointer-events-none fixed inset-0 z-[5]" />
+      <Chapters />
+      <Resume />
+      <div aria-hidden className="grain pointer-events-none fixed inset-0 z-[40]" />
     </>
   );
 }
