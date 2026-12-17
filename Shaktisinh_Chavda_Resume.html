@@ -6,14 +6,14 @@
 <title>Shaktisinh Chavda | AI Product Engineer | Resume</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  /* One calm A4 page: few words, generous space, one accent. Real text for applicant tracking systems. */
+  /* One A4 page, single column, real text: balanced density for recruiters and applicant tracking systems. */
   :root {
-    --ink: #17171b;
-    --body: #3a3a42;
-    --mute: #8a8a94;
-    --rule: #e4e4e8;
+    --ink: #16161a;
+    --body: #34343c;
+    --mute: #7a7a84;
+    --rule: #dedee3;
     --accent: #a3123a;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -21,46 +21,51 @@
   body {
     font-family: "Inter", -apple-system, "Segoe UI", Arial, sans-serif;
     color: var(--body);
-    font-size: 9.9pt;
-    line-height: 1.55;
+    font-size: 9.7pt;
+    line-height: 1.5;
     -webkit-font-smoothing: antialiased;
   }
   .page {
     width: 210mm;
     min-height: 297mm;
     margin: 24px auto;
-    padding: 20mm 20mm 16mm;
+    padding: 15mm 17mm 12mm;
     background: #fff;
     box-shadow: 0 2px 24px rgba(0, 0, 0, 0.08);
   }
   a { color: inherit; text-decoration: none; }
 
-  h1 { font-size: 24pt; line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
-  .role { margin-top: 8px; font-size: 10.5pt; color: var(--accent); }
-  .contact { margin-top: 10px; font-size: 8.8pt; color: var(--mute); }
-  .contact span { margin: 0 6px; color: var(--rule); }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 11px; border-bottom: 1.5px solid var(--ink); }
+  h1 { font-size: 23pt; line-height: 1; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+  .role { margin-top: 6px; font-size: 10.4pt; font-weight: 500; color: var(--accent); }
+  .contact { text-align: right; font-size: 8.7pt; line-height: 1.6; color: var(--body); }
 
-  .summary { margin-top: 22px; max-width: 150mm; }
+  .summary { margin-top: 12px; }
+  .summary b { color: var(--ink); font-weight: 600; }
 
-  section { margin-top: 24px; }
+  section { margin-top: 16px; }
   h2 {
-    font-size: 8pt; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute);
-    padding-bottom: 6px; margin-bottom: 12px; border-bottom: 1px solid var(--rule);
+    font-size: 8.4pt; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent);
+    padding-bottom: 4px; margin-bottom: 8px; border-bottom: 1px solid var(--rule);
   }
 
-  .item + .item { margin-top: 14px; }
+  .item + .item { margin-top: 10px; }
   .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .title { color: var(--ink); font-weight: 600; }
+  .title { font-size: 10.2pt; color: var(--ink); font-weight: 600; }
   .title i { font-style: normal; font-weight: 400; color: var(--body); }
+  .title i::before { content: "|"; color: var(--rule); margin: 0 7px; }
   .when { flex-shrink: 0; font-size: 8.8pt; color: var(--mute); font-variant-numeric: tabular-nums; }
+  .ctx { margin-top: 1px; color: var(--mute); font-size: 9.2pt; }
+  .link { font-size: 8.6pt; color: var(--mute); }
 
-  ul { margin-top: 4px; padding-left: 14px; }
-  li + li { margin-top: 3px; }
+  ul { margin-top: 3px; padding-left: 14px; }
+  li + li { margin-top: 2px; }
   li::marker { color: var(--accent); }
-  .line { margin-top: 3px; }
+  li b { color: var(--ink); font-weight: 600; }
+  .tech { margin-top: 3px; font-size: 8.7pt; color: var(--mute); }
 
-  .skills { display: grid; grid-template-columns: 30mm 1fr; row-gap: 5px; }
-  .skills dt { color: var(--ink); font-weight: 500; }
+  .skills { display: grid; grid-template-columns: 32mm 1fr; row-gap: 3px; }
+  .skills dt { color: var(--ink); font-weight: 600; }
 
   @page { size: A4; margin: 0; }
   @media print {
@@ -73,15 +78,19 @@
 <div class="page">
 
   <header>
-    <h1>Shaktisinh Chavda</h1>
-    <p class="role">AI Product Engineer</p>
-    <p class="contact">
-      <a href="mailto:connectshaktisinh@gmail.com">connectshaktisinh@gmail.com</a><span>/</span>+91 72111 58468<span>/</span><a href="https://www.shaktisinh.engineer">shaktisinh.engineer</a><span>/</span><a href="https://www.linkedin.com/in/connectshaktisinh/">LinkedIn</a><span>/</span><a href="https://github.com/Shaktisinhchavda">GitHub</a><span>/</span>Ahmedabad
-    </p>
+    <div>
+      <h1>Shaktisinh Chavda</h1>
+      <p class="role">AI Product Engineer</p>
+    </div>
+    <div class="contact">
+      <a href="mailto:connectshaktisinh@gmail.com">connectshaktisinh@gmail.com</a> &middot; +91 72111 58468<br>
+      <a href="https://www.shaktisinh.engineer">shaktisinh.engineer</a> &middot; Ahmedabad, India<br>
+      <a href="https://www.linkedin.com/in/connectshaktisinh/">linkedin.com/in/connectshaktisinh</a> &middot; <a href="https://github.com/Shaktisinhchavda">github.com/Shaktisinhchavda</a>
+    </div>
   </header>
 
   <p class="summary">
-    I build LLM agents that do real work inside companies: agentic software, voice agents, and small models trained with reinforcement learning.
+    Final-year AI/ML student working full-time as an AI Product Engineer. I ship <b>LLM agents</b> into real business workflows, have built <b>multilingual voice agents</b> and <b>frontier-model benchmarks</b>, and train small models with <b>reinforcement learning</b>. Comfortable with startup pace, client conversations and AI-assisted development (Claude Code, Codex).
   </p>
 
   <section>
@@ -89,35 +98,38 @@
 
     <div class="item">
       <div class="head">
-        <p class="title">SaarthiOS <i>&nbsp;AI Product Engineer</i></p>
+        <p class="title">SaarthiOS<i>AI Product Engineer, Full-time</i></p>
         <p class="when">Sep 2026 - Present</p>
       </div>
-      <p class="line">Building Right Hand, an AI chief of staff that turns a company's email into decisions.</p>
+      <p class="ctx">Right Hand: an AI chief of staff that turns a company's email into briefs, tracked obligations and decisions.</p>
       <ul>
-        <li>Built an agent that answers questions over company knowledge and checks every citation.</li>
-        <li>Designed AI co-workers that take tasks from each team, and add new roles when needed.</li>
-        <li>Rewrote the engine that decides each next action and who should take it.</li>
+        <li>Built <b>Ask</b>, a tool-using RAG agent over hybrid search that verifies every citation before answering.</li>
+        <li>Designed <b>dynamic AI co-workers</b> that take each team's tasks and add new roles when needed.</li>
+        <li>Rewrote the <b>next-action engine</b> to reason over the whole matter and route each move to the right person.</li>
+        <li>Ran the product on a <b>self-hosted open-weight model</b> alongside hosted APIs.</li>
+      </ul>
+      <p class="tech">Python, FastAPI, PostgreSQL + pgvector, Claude, Gemini, Qwen, Google Cloud</p>
+    </div>
+
+    <div class="item">
+      <div class="head">
+        <p class="title">SalesAgents AI<i>AI/ML Intern</i></p>
+        <p class="when">Aug 2026 - Sep 2026</p>
+      </div>
+      <ul>
+        <li>Built on the <b>real-time voice pipeline</b> (STT, turn-taking, LLM, TTS) for Hindi and English sales calls.</li>
+        <li>Wrote the <b>prompts for every model in a call</b>, so agents follow scripts and handle objections.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="head">
-        <p class="title">SalesAgents AI <i>&nbsp;AI/ML Intern</i></p>
-        <p class="when">Aug - Sep 2026</p>
+        <p class="title">Ambiguity Labs<i>AI Research Intern</i></p>
+        <p class="when">Jun 2026 - Aug 2026</p>
       </div>
       <ul>
-        <li>Worked on real-time sales voice agents in English, Hindi and Hinglish.</li>
-        <li>Wrote the prompts behind each call: turn-taking, conversation and post-call analysis.</li>
-      </ul>
-    </div>
-
-    <div class="item">
-      <div class="head">
-        <p class="title">Ambiguity Labs <i>&nbsp;AI Research Intern</i></p>
-        <p class="when">Jun - Aug 2026</p>
-      </div>
-      <ul>
-        <li>Wrote and reviewed benchmark tasks used to evaluate frontier AI models.</li>
+        <li>Authored <b>benchmark tasks for evaluating frontier AI models</b> with measurable pass/fail criteria.</li>
+        <li>Reviewed peers' tasks for unclear requirements, wrong reference answers and grading gaps.</li>
       </ul>
     </div>
   </section>
@@ -126,38 +138,55 @@
     <h2>Projects</h2>
 
     <div class="item">
-      <p class="title"><a href="https://github.com/Shaktisinhchavda/browser-agent-rl">Browser agent trained with RL</a></p>
-      <p class="line">Taught a 0.5B model to use a live web page with SFT, then GRPO, on a single 4 GB GPU.</p>
+      <div class="head">
+        <p class="title">Browser agent trained with RL</p>
+        <a class="link" href="https://github.com/Shaktisinhchavda/browser-agent-rl">github.com/Shaktisinhchavda/browser-agent-rl</a>
+      </div>
+      <ul>
+        <li>Fine-tuned <b>Qwen2.5-0.5B</b> with LoRA to use live web pages: SFT, then <b>GRPO on one 4 GB GPU</b>.</li>
+        <li>Designed a staged reward so the model learns before its first success; <b>10/10</b> on MiniWoB click-test.</li>
+      </ul>
     </div>
 
     <div class="item">
-      <p class="title"><a href="https://github.com/Shaktisinhchavda/webmorph">WebMorph</a></p>
-      <p class="line">Edit any live website by clicking an element and describing the change in plain English.</p>
+      <div class="head">
+        <p class="title">WebMorph<i>AI visual web editor</i></p>
+        <a class="link" href="https://github.com/Shaktisinhchavda/webmorph">github.com/Shaktisinhchavda/webmorph</a>
+      </div>
+      <ul>
+        <li>Click an element, describe the change; the LLM returns a <b>small JSON patch</b> that can't break the page.</li>
+      </ul>
     </div>
 
     <div class="item">
-      <p class="title"><a href="https://github.com/Shaktisinhchavda/VizDataAI">VizData AI</a></p>
-      <p class="line">Talk to a spreadsheet: two agents on a local 7B model, one edits and one analyses.</p>
+      <div class="head">
+        <p class="title">VizData AI<i>Conversational spreadsheet</i></p>
+        <a class="link" href="https://github.com/Shaktisinhchavda/VizDataAI">github.com/Shaktisinhchavda/VizDataAI</a>
+      </div>
+      <ul>
+        <li><b>Two CrewAI agents on a local 7B model</b>: one edits the data, the other analyses a safe copy.</li>
+      </ul>
     </div>
   </section>
 
   <section>
     <h2>Skills</h2>
     <dl class="skills">
-      <dt>Agents</dt><dd>LangGraph, CrewAI, MCP, tool calling, RAG, evals</dd>
-      <dt>Training</dt><dd>PyTorch, Hugging Face TRL, SFT, LoRA, GRPO</dd>
-      <dt>Engineering</dt><dd>Python, TypeScript, FastAPI, Next.js, PostgreSQL, Docker</dd>
-      <dt>Tools</dt><dd>Claude Code, Codex</dd>
+      <dt>Agents and LLMs</dt><dd>LangGraph, CrewAI, LangChain, MCP, tool calling, agentic RAG, evals and benchmarks</dd>
+      <dt>Training</dt><dd>PyTorch, Hugging Face Transformers and TRL, SFT, LoRA, GRPO</dd>
+      <dt>Voice</dt><dd>Speech-to-text, turn-taking, text-to-speech, prompts for spoken agents</dd>
+      <dt>Engineering</dt><dd>Python, TypeScript, SQL, FastAPI, Next.js, PostgreSQL, Docker, Playwright</dd>
+      <dt>AI tools</dt><dd>Claude Code, Codex</dd>
     </dl>
   </section>
 
   <section>
     <h2>Education</h2>
     <div class="head">
-      <p class="title">L.D. College of Engineering <i>&nbsp;B.Tech, AI and Machine Learning</i></p>
+      <p class="title">L.D. College of Engineering, Ahmedabad<i>B.Tech, AI and Machine Learning</i></p>
       <p class="when">2023 - 2027</p>
     </div>
-    <p class="line">CGPA 7.9 / 10</p>
+    <p class="ctx">Final year &middot; CGPA 7.9 / 10</p>
   </section>
 
 </div>
